@@ -1,1 +1,4 @@
+## Quick-Start Guide
+For detailed beginner instructions on Canva template editing, sharing, and file exporting, please view the full guide here: [quick-start.md](./quick-start.md)
 
+This document covers three common Canva operations for student coursework. All steps are simplified for users without professional design experience.
