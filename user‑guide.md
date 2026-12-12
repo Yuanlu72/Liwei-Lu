@@ -17,7 +17,7 @@ This task helps college students decorate coursework posters or slides with extr
 ![Adjust element layer order in Canva](assets/task‑1.png)
 
 ### Check the result
-Your custom icon or shape appears on the canvas at your expected position. All text boxes stay fully visible and will not be blocked by overlay graphics.
+Your custom icon or shape appears on the canvas at your expected position. All text boxes stay fully visible and will not be covered by overlay graphics.
 
 ## Task 2: Save your finished design as a reusable personal template
 ### Before you start
