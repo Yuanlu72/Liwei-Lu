@@ -6,4 +6,4 @@ This document covers three common Canva operations for student coursework. All s
 ## Extended User Guide
 For extra Canva beginner tasks including graphic element editing and saving personal reusable templates:
 [User guide](./user‑guide.md)
-For common questions about Canva template editing, sharing, exporting, graphic elements, and layer adjustments, see the [faq](./add-faq.md).
+For common questions about Canva template editing, sharing, exporting, graphic elements, and layer adjustments, see the [faq](./faq.md).
