@@ -60,4 +60,4 @@ Numbered steps
  
 Success check
  
-The file is successfully saved to your local folder in the correct format and clear quality, ready for course submission.
+Open your downloaded file locally to confirm it uses your target format and displays correctly for course submission.
